@@ -124,7 +124,7 @@
       "y": "Afa02-PzwjqO9fLguUBLI2Jp0m-isuKGyMimdAPe8ic",
       "alg": "ES256",
       "use": "sig",
-      "kid": "C1KGiBD2GmP6pD5ERkrR_YJxCBjAta59UJJSOnq18MQ"
+      "kid": "testkey123"
     }
   ]
 }
