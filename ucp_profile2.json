@@ -123,8 +123,7 @@
       "x": "eUhL35WlJM3cLF_OSBMBQD7siHx05UKPooSWht-mA1s",
       "y": "Afa02-PzwjqO9fLguUBLI2Jp0m-isuKGyMimdAPe8ic",
       "alg": "ES256",
-      "use": "sig",
-      "kid": "testkey123"
+      "use": "sig"
     }
   ]
 }
